@@ -1,0 +1,20 @@
+=== Production Safety Rules: Local AI Linux Operations ===
+
+1. Pre-Filter Logs Before Calling the LLM
+   - Count & strip INFO noise in Python/grep first; send only WARN/ERROR/CRITICAL.
+   - Keeps CPU triage fast (~3s) and protects your model context window.
+
+2. Enforce Strict Timeouts & flock Concurrency Guards
+   - Always set HTTP timeouts (e.g., 60s) + safe CRITICAL fallback if Ollama is down.
+   - Always wrap cron jobs with flock -n so slow runs never pile up.
+
+3. Lock Down Operational Reports & Logs
+   - Directory: chmod 700 ~/ai-ops/reports
+   - Reports:   chmod 600 digest-YYYY-MM-DD.md latest-alert.json
+
+4. Human-in-the-Loop Remediation Only
+   - NEVER let a local LLM auto-execute shell commands, restarts, or deletes.
+   - Use AI for fast triage & summaries; humans approve every production action.
+
+5. Keep Ollama Private on Loopback (or Behind Lesson 8 HTTPS Proxy)
+   - Pin OLLAMA_HOST=127.0.0.1:11434 (never expose raw 11434 to the network).

@@ -1,0 +1,38 @@
+{
+  "timestamp_utc": "2026-12-19 23:08:26Z",
+  "models": {
+    "embed": "all-minilm:latest",
+    "chat": "qwen-fast:latest"
+  },
+  "retrieved": [
+    {
+      "source": "db-failover-runbook.md",
+      "score": 0.819
+    },
+    {
+      "source": "db-failover-runbook.md",
+      "score": 0.6351
+    },
+    {
+      "source": "oncall-escalation.md",
+      "score": 0.4803
+    }
+  ],
+  "analysis": {
+    "matched_runbook": "db-failover-runbook.md",
+    "remediation_steps": [
+      "Verify primary health with pg_isready -h 127.0.0.1 -p 5432 and inspect idle-in-transaction sessions.",
+      "Check PgBouncer pool stats (SHOW POOLS; and SHOW CLIENTS;) before changing limits.",
+      "If replication lag is under 30 seconds, reload PgBouncer (systemctl reload pgbouncer) after terminating stuck idle transactions.",
+      "Never trigger an automated primary failover without on-call database lead approval."
+    ],
+    "requires_human_approval": true,
+    "root_cause": "HTTP 502/503 spike, or database pool exhaustion blocking orders",
+    "severity": "P1"
+  },
+  "telemetry": {
+    "eval_count": 181,
+    "tok_per_sec": 54.13,
+    "total_sec": 3.88
+  }
+}

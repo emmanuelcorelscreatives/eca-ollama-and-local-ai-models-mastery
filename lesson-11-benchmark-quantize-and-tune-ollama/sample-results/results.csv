@@ -1,0 +1,4 @@
+model,num_ctx,num_thread,eval_tokens,load_ms,prompt_tok_s,gen_tok_s,total_s,mem_mb
+qwen2.5:0.5b,2048,2,100,1073.5,177.9,32.8,4.43,544.0
+qwen2.5:0.5b,2048,4,100,1130.5,348.2,71.6,2.69,544.0
+qwen2.5:0.5b,2048,8,100,823.1,413.5,84.9,2.14,544.0

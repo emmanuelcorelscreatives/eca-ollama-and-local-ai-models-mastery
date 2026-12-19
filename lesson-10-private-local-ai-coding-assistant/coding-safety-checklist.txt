@@ -1,0 +1,19 @@
+========================================================================================
+  5 SAFETY RULES FOR OFFLINE LOCAL AI CODE REVIEW & REFACTORING
+========================================================================================
+  1. NEVER auto-overwrite source files blindly.
+     Write AI refactors to a .refactored copy, inspect every line with 'diff -u',
+     and commit clean baselines in Git before applying changes.
+
+  2. NEVER feed .env files, private keys, or production credentials into prompts.
+     Even on 127.0.0.1:11434, keep secrets out of prompt history and terminal logs.
+
+  3. Keep temperature low (0.1) for deterministic code reviews & refactors.
+     Low temperature prevents creative hallucinations in security audits.
+
+  4. Combine structured JSON output + clean exit codes (0 pass / 2 blocked).
+     Use exit codes in .git/hooks/pre-commit and local CI pipelines reliably.
+
+  5. ALWAYS run your unit tests & syntax checks after accepting a refactor.
+     Treat local AI as a fast pair programmer—never a blind autopilot.
+========================================================================================

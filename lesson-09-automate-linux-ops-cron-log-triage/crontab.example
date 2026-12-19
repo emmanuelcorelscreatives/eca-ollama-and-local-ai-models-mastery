@@ -1,0 +1,4 @@
+# Lesson 9 crontab template - run the local AI daily health digest every day at 07:00.
+# Install with:  crontab -e   (or append it as shown in the lesson)
+# Replace YOUR_USERNAME with your own Linux username.
+0 7 * * * /home/YOUR_USERNAME/ai-ops/run-daily-digest.sh

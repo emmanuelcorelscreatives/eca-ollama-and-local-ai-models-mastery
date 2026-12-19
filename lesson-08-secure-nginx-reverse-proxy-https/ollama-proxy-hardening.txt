@@ -1,0 +1,19 @@
+=== Production Linux Hardening Checklist (Ollama + Nginx) ===
+
+1. UFW Firewall Rules:
+   sudo ufw allow 443/tcp          # or 8443/tcp for custom HTTPS port
+   sudo ufw deny  11434/tcp        # block direct external access to Ollama
+   sudo ufw status verbose
+
+2. Keep Ollama Strictly on Loopback (Lesson 5 systemd drop-in):
+   /etc/systemd/system/ollama.service.d/override.conf
+   Environment="OLLAMA_HOST=127.0.0.1:11434"
+
+3. Public Domain TLS (replace self-signed cert):
+   sudo apt install certbot python3-certbot-nginx
+   sudo certbot --nginx -d ai.yourdomain.com
+
+4. Token Hygiene:
+   - Store token in root-only /etc/nginx/snippets/ollama-token.conf (0600)
+   - Load client token from environment variable (never commit to Git)
+   - Rotate token periodically: sudo nginx -t && sudo nginx -s reload

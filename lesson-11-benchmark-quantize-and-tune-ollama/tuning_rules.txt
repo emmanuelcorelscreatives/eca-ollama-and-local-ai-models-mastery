@@ -1,0 +1,23 @@
+======================================================================
+   5 PRODUCTION TUNING RULES FOR OLLAMA ON LINUX (CPU & GPU)
+======================================================================
+1. Right-size num_ctx to your real workload.
+   Large context windows expand KV-cache RAM linearly and slow down
+   generation. Use 2048-4096 for chat/CLI, and 8192+ only when needed.
+
+2. Match num_thread to physical CPU cores.
+   On CPU inference, too few threads underutilize the processor, while
+   oversubscribing virtual hyperthreads adds cache thrashing.
+
+3. Pick Q4_K_M as your default quantization sweet spot.
+   4-bit K-quant cuts RAM by ~75% vs FP16 with tiny quality loss.
+   Use Q8_0 only when VRAM/RAM is plentiful and precision is critical.
+
+4. Cap concurrency & residency in systemd override.conf.
+   Set OLLAMA_MAX_LOADED_MODELS, OLLAMA_NUM_PARALLEL, and
+   OLLAMA_FLASH_ATTENTION=1 to prevent OOM kills under parallel load.
+
+5. Re-benchmark after every upgrade or model swap.
+   Save CSV/JSON baselines so regressions in tok/s or RAM show up
+   immediately instead of surprising users in production.
+======================================================================

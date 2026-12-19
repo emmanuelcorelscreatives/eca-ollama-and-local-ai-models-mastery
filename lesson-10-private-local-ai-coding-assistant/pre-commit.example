@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+# .git/hooks/pre-commit — Offline Local AI Security Gate (Ollama 127.0.0.1:11434)
+set -euo pipefail
+
+echo "[pre-commit] Running offline AI staged diff review..."
+if ! "$HOME/ai-coder/codeai.py" diff-review; then
+  echo "[pre-commit] Commit blocked: fix CRITICAL/HIGH issues before committing."
+  exit 1
+fi
+echo "[pre-commit] Passed offline AI security gate."

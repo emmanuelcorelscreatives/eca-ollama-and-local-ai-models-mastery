@@ -1,0 +1,35 @@
+[
+  {
+    "model": "qwen2.5:0.5b",
+    "num_ctx": 2048,
+    "num_thread": 2,
+    "eval_tokens": 100,
+    "load_ms": 1073.5,
+    "prompt_tok_s": 177.9,
+    "gen_tok_s": 32.8,
+    "total_s": 4.43,
+    "mem_mb": 544.0
+  },
+  {
+    "model": "qwen2.5:0.5b",
+    "num_ctx": 2048,
+    "num_thread": 4,
+    "eval_tokens": 100,
+    "load_ms": 1130.5,
+    "prompt_tok_s": 348.2,
+    "gen_tok_s": 71.6,
+    "total_s": 2.69,
+    "mem_mb": 544.0
+  },
+  {
+    "model": "qwen2.5:0.5b",
+    "num_ctx": 2048,
+    "num_thread": 8,
+    "eval_tokens": 100,
+    "load_ms": 823.1,
+    "prompt_tok_s": 413.5,
+    "gen_tok_s": 84.9,
+    "total_s": 2.14,
+    "mem_mb": 544.0
+  }
+]

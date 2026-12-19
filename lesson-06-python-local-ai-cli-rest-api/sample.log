@@ -1,0 +1,5 @@
+2026-12-19 08:14:02 INFO  nginx: worker process started on port 80
+2026-12-19 08:15:11 ERROR nginx: connect() failed (111: Connection refused) to 127.0.0.1:8080
+2026-12-19 08:16:04 WARN  disk: /var/log usage at 91 percent
+2026-12-19 08:17:29 ERROR sshd: Failed password for invalid user admin from 203.0.113.42
+2026-12-19 08:18:10 ERROR postgres: FATAL password authentication failed for user appuser

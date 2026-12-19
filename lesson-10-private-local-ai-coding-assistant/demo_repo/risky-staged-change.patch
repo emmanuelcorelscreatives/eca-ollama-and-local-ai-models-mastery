@@ -1,0 +1,12 @@
+diff --git a/billing.py b/billing.py
+index 88da68b..a516058 100644
+--- a/billing.py
++++ b/billing.py
+@@ -25,3 +25,7 @@ def apply_discount(amount, percent):
+ 
+ def calculate_total(price, qty):
+     return price * qty
++
++def export_billing_csv(out_path):
++    api_token = "sk-live-secret-998877"
++    os.system(f"cp {out_path} /tmp/backup.csv")

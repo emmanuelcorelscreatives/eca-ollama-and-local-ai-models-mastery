@@ -1,0 +1,8 @@
+# Template for /etc/nginx/snippets/ollama-token.conf
+# The real bearer token is generated on YOUR server and is intentionally NOT included here.
+#
+#   OLLAMA_TOKEN=$(openssl rand -hex 24)
+#   printf 'set $expected_auth "Bearer %s";\n' "$OLLAMA_TOKEN" | sudo tee /etc/nginx/snippets/ollama-token.conf >/dev/null
+#   sudo chmod 600 /etc/nginx/snippets/ollama-token.conf && sudo chown root:root /etc/nginx/snippets/ollama-token.conf
+#
+set $expected_auth "Bearer REPLACE_WITH_YOUR_GENERATED_TOKEN";

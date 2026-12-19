@@ -1,0 +1,5 @@
+# Lesson 4 embedding model. In the recorded lesson this was built from a local GGUF:
+#   FROM ./all-minilm.gguf
+# Students can pull the equivalent model directly:
+#   ollama pull all-minilm
+FROM ./all-minilm.gguf

@@ -1,0 +1,5 @@
+2026-12-19 08:01:05 INFO systemd Started ollama.service
+2026-12-19 08:12:44 WARNING nginx Slow response from 127.0.0.1:8080
+2026-12-19 08:14:22 ERROR nginx Upstream connection timed out
+2026-12-19 08:19:03 ERROR postgres Connection pool exhausted
+2026-12-19 08:25:17 CRITICAL disk Root partition usage above 95%

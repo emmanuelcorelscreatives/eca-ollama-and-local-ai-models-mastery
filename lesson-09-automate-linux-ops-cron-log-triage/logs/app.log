@@ -1,0 +1,18 @@
+2026-12-19 00:05:11 INFO  nginx: GET /healthz 200 2ms
+2026-12-19 00:30:02 INFO  worker: scheduled cache warm completed in 140ms
+2026-12-19 01:12:44 WARN  sshd: Failed password for invalid user admin from 203.0.113.45 port 51922
+2026-12-19 01:12:47 WARN  sshd: Failed password for invalid user admin from 203.0.113.45 port 51928
+2026-12-19 01:12:51 ERROR sshd: Repeated auth failures from 203.0.113.45 (possible brute-force)
+2026-12-19 02:00:00 INFO  backup: nightly pg_dump finished (412 MB)
+2026-12-19 02:15:18 INFO  nginx: GET /api/v1/status 200 4ms
+2026-12-19 03:04:09 WARN  diskmon: /var filesystem usage reached 89% (threshold 85%)
+2026-12-19 03:18:22 INFO  worker: processed 1280 background jobs
+2026-12-19 03:45:10 ERROR postgres: connection pool timeout after 5000ms on db_primary
+2026-12-19 03:45:12 ERROR nginx: 502 Bad Gateway upstream=127.0.0.1:8080 uri=/api/v1/orders
+2026-12-19 03:45:15 CRITICAL app-api: unhandled DB timeout, worker PID 4812 restarted by systemd
+2026-12-19 04:00:01 INFO  nginx: GET /healthz 200 3ms
+2026-12-19 04:30:19 INFO  worker: queue depth nominal (4 jobs)
+2026-12-19 05:15:00 INFO  nginx: GET /api/v1/status 200 3ms
+2026-12-19 06:00:05 WARN  diskmon: /var filesystem usage reached 91% (cleanup recommended)
+2026-12-19 06:30:11 INFO  ollama: local model server healthy on 127.0.0.1:11434
+2026-12-19 06:55:00 INFO  nginx: GET /healthz 200 2ms

@@ -1,0 +1,31 @@
+# Secrets - never commit
+.env
+.env.*
+*.key
+*.pem
+*.crt
+.htpasswd
+*htpasswd*
+ollama-token.conf
+.webui_secret_key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output
+reports/
+backups/
+index.json
+*.lock
+.triage.lock
+*.log
+!**/logs/app.log
+!**/sample.log
+!**/incident.log
+
+# OS / editor
+.DS_Store
+*.swp

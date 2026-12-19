@@ -1,0 +1,7 @@
+Emmanuel Corels Academy Student Onboarding Notes
+
+New students receive their lab account login details on their first day. Every student must change the temporary password after the first login.
+
+The Linux course has 12 modules, and each module ends with a hands-on lab exercise.
+
+Office hours with the instructor are held every Wednesday from 3:00 PM to 5:00 PM in Lab Room B.

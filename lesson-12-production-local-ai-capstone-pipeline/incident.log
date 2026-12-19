@@ -1,0 +1,5 @@
+2026-12-20T02:14:03Z prod-db-01 pgbouncer[4182]: WARNING pooler error: client_login_timeout on db=orders_prod
+2026-12-20T02:14:09Z prod-db-01 pgbouncer[4182]: FATAL: no more connections allowed (max_client_conn=500 reached)
+2026-12-20T02:14:12Z prod-db-01 postgres[3910]: WARNING standby replication lag reached 18.4s on wal_receiver
+2026-12-20T02:14:15Z prod-api-02 nginx[2104]: ERROR upstream timed out (502 Bad Gateway) on POST /api/orders
+2026-12-20T02:14:19Z prod-api-02 app[8821]: ERROR checkout worker retry exhausted after 3 attempts (db pool full)

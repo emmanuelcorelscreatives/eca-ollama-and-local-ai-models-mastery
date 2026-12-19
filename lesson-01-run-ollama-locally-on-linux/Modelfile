@@ -1,0 +1,12 @@
+# Lesson 1 Modelfile (recorded lesson built the model from a local GGUF file:
+#   FROM /workspace/ollama-tutorial/models/qwen2.5-0.5b-instruct-q4_k_m.gguf )
+# For students, start from the official model instead:
+FROM qwen2.5:0.5b
+TEMPLATE """{{- if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{- range .Messages }}<|im_start|>{{ .Role }}
+{{ .Content }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+PARAMETER stop "<|im_start|>"
+PARAMETER stop "<|im_end|>"
