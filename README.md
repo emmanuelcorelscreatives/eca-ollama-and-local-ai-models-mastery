@@ -1,5 +1,8 @@
 # Ollama & Local AI Models Mastery Course — Course Resources
 
+> **Copy-Pasteable Commands & Line-by-Line Walkthrough Guide:** Read [COMMANDS_AND_CODE_GUIDE.md](./COMMANDS_AND_CODE_GUIDE.md) for every exact command, Modelfile, Nginx config, systemd unit, and Python script across all 12 lessons — with line-by-line explanations so you never have to retype from video.
+
+
 **Instructor:** Emmanuel Corels · **Emmanuel Corels Academy** · [www.emmanuelcorels.com](https://www.emmanuelcorels.com)
 
 Welcome! This repository holds the **downloadable resources for all 12 lessons** of the **Ollama & Local AI Models Mastery Course**: the exact commands, scripts, Modelfiles, configuration templates, sample logs, runbooks and hands-on practice labs used in each lesson. Everything runs **locally and privately** on your own Linux machine with [Ollama](https://ollama.com) — no cloud API keys required.
